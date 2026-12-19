@@ -1,50 +1,77 @@
 <!doctype html>
+<!--
+  Hello, agent. A clean Markdown summary of this résumé lives at /llms.txt.
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Paul Datta — Résumé | Applied AI &amp; Technical Sales Leadership</title>
-  <meta name="description" content="Paul Datta’s experience in applied AI, technical sales, practice leadership and training across Asia Pacific.">
+  <title>Paul Datta — Résumé | Applied AI, Harness Engineering &amp; Technical Leadership</title>
+  <meta name="description" content="Paul Datta's résumé: 19 years in enterprise software, harness engineering, multi-agent orchestration, AI-driven SDLC, and APAC technical sales leadership at Google Cloud, Microsoft, TCS, and Yale.">
   <link rel="canonical" href="https://www.pauldatta.com/resume/">
+  <link rel="alternate" type="text/plain" href="../llms.txt" title="LLM and Agent Profile">
   <link rel="stylesheet" href="../index.css">
   <meta name="theme-color" content="#faf7ee">
 </head>
 <body>
-  <main class="cv">
+  <main class="cv" id="cv" data-lens="all">
     <header class="mast">
       <a class="link" id="portfolio" href="../index.html">← Portfolio</a>
-      <button class="outline" id="print" onclick="window.print()"><svg class="icon" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h2"/></svg>Print / Save PDF</button>
+      <div class="cv-tools">
+        <div class="lens-bar" role="group" aria-label="Highlight résumé perspective">
+          <button class="lens-btn" type="button" data-set-lens="all" aria-pressed="true">Full</button>
+          <button class="lens-btn" type="button" data-set-lens="exec" aria-pressed="false">Executive</button>
+          <button class="lens-btn" type="button" data-set-lens="eng" aria-pressed="false">Engineering</button>
+        </div>
+        <button class="outline" id="print" type="button" onclick="window.print()"><svg class="icon" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h2"/></svg>Print / Save PDF</button>
+      </div>
     </header>
     <section class="cv-intro">
       <h1>Paul Datta<span class="accent">.</span></h1>
-      <p class="byline">Applied AI · Technical sales · Regional leadership</p>
-      <div class="social"><span>Singapore</span><a id="cv-contact" href="https://www.linkedin.com/in/paulkarandatta/">LinkedIn ↗</a><a id="cv-source" href="https://github.com/pauldatta">GitHub ↗</a><a id="cv-writing" href="https://aipositive.substack.com/">AI Positive ↗</a><a id="cv-home" href="https://www.pauldatta.com/">pauldatta.com</a></div>
-      <p class="summary">I’ve spent 19 years building software, advising executives and leading regional programs across Asia Pacific. I learn new technologies by putting them to work. I take the same prototype into an executive briefing to explain an investment and into an engineering workshop to show how it works.</p>
+      <p class="byline">Applied AI · Harness engineering · Multi-agent systems · Technical leadership</p>
+      <div class="social"><span>Singapore</span><a id="cv-contact" href="https://www.linkedin.com/in/paulkarandatta/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a id="cv-source" href="https://github.com/pauldatta" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a id="cv-writing" href="https://aipositive.substack.com/" target="_blank" rel="noopener noreferrer">AI Positive ↗</a><a id="cv-home" href="https://www.pauldatta.com/">pauldatta.com</a></div>
+      <p class="summary">I have spent 19 years building enterprise software, advising executives, and leading technical practices across Asia Pacific. I learn new technologies by putting them to work in code first, then carrying the same architecture into boardroom decisions and engineering workshops. My work pairs hands-on systems engineering (harness engineering, agent swarm design, multi-agent orchestration, and AIDLC) with enterprise technical sales across regulated industries.</p>
     </section>
     <section class="cv-section"><h2>Experience</h2><div>
-      <article><h3>Google Cloud · Practice Specialist, APAC</h3><p class="dates">July 2024 – Present · Singapore</p>
-        <p><strong>Technical sales.</strong> I lead discovery sessions with executives and engineering teams across Asia Pacific. We agree on what a better outcome would look like, compare architectures and design a pilot that can inform a buying decision.</p>
-        <p><strong>Applied AI.</strong> I build prototypes for understanding legacy applications, retrieving knowledge and evaluating coding agents. I work with teams to test the results against their existing workflow and decide where human review matters.</p>
-        <p><strong>Regional programs.</strong> I plan executive roadshows, present live demos and design AI training for engineers, partners and sales teams. I publish hands-on labs in four languages.</p>
+      <article><h3>Google Cloud · Practice Specialist, Agentic AI &amp; Application Modernization (APAC)</h3><p class="dates">July 2024 – Present · Singapore</p>
+        <p data-track="exec"><strong>Technical leadership and enterprise sales.</strong> Founding APAC technical specialist for Google’s developer AI portfolio (Gemini Code Assist, Gemini CLI, and Google Antigravity), now focused on governed agentic modernization across regulated banking, telecom, and public-sector enterprises. Partner with C-level and engineering leaders on architecture comparisons, competitive benchmarks, security and governance blockers (RBAC, data residency, identity federation), and pilot-to-production roadmaps.</p>
+        <p data-track="eng"><strong>Hands-on engineering and harness architecture.</strong> Architect and build production-grade agentic systems and automation. Led architecture and co-built a 35K+ line full-stack Graph RAG knowledge platform (Python, FastAPI, React, TypeScript, Cloud Spanner Graph, Terraform) handed over to Engineering. Co-built legacy code-intelligence tooling benchmarked on 1M+ lines of Java EE, shipped open-source agent evaluation rubrics and CLI scanners, and contributed upstream to <a id="cv-cli-pr" href="https://github.com/google-gemini/gemini-cli/pull/5274" target="_blank" rel="noopener noreferrer">google-gemini/gemini-cli</a>.</p>
+        <p data-track="exec"><strong>Regional enablement and AIDLC adoption.</strong> Designed curriculum and led five multi-day in-person AI engineering cohorts across Singapore, Beijing, and Kuala Lumpur. Built repeatable field automation, executive roadshows, and hands-on workshops published in four languages for engineers, partners, and technical sales teams.</p>
       </article>
       <article><h3>Microsoft · Cloud Solution Architect, Apps Innovation</h3><p class="dates">November 2022 – July 2024 · Singapore</p>
-        <p>When GPT-3.5 launched on Azure OpenAI Service, I worked with ChatGPT models and retrieval-augmented generation (RAG) to build applications that answered questions using enterprise data.</p>
-        <p>I helped teams combine low-code apps and automation on Microsoft Power Platform with custom code on Azure. I also coached Azure OpenAI hackathons and served as Chief Learning Officer for Microsoft Singapore.</p>
+        <p data-track="eng">Incubated early enterprise Generative AI and retrieval-augmented generation (RAG) applications on Azure OpenAI Service when GPT-3.5 launched, helping regulated customers move from pilots to governed production architectures.</p>
+        <p data-track="exec">Designed hybrid enterprise applications combining Azure cloud services with Microsoft Power Platform automation. Coached Azure OpenAI hackathons and served as Chief Learning Officer for Microsoft Singapore.</p>
       </article>
-      <article><h3>Tata Consultancy Services · Head of Digital Workplace, APAC</h3><p class="dates">November 2007 – October 2022 · Multiple roles</p>
-        <p>I grew from technical architect to leading the Digital Workplace practice across Asia Pacific. My teams built Microsoft 365 collaboration tools around how employees worked.</p>
+      <article><h3>Tata Consultancy Services · Head of Digital Workplace, APAC</h3><p class="dates">November 2007 – October 2022 · Singapore &amp; Global</p>
+        <p data-track="exec">Progressed over 15 years from technical architect to leading the Digital Workplace consulting and engineering practice across Asia Pacific, delivering large-scale workplace transformations for enterprises across ASEAN, Japan, Europe, and North America.</p>
+        <p data-track="eng">Built and scaled persona-driven productivity platforms, knowledge systems, and application integrations on Microsoft 365 and open-source stacks.</p>
       </article>
-      <article><h3>Yale Institute for Network Science · Research Scholar</h3><p class="dates">December 2016 – July 2018 · Tata–Yale research appointment</p>
-        <p>At the Human Nature Lab, I studied how workplace relationships could help people adopt better security habits.</p>
+      <article><h3>Yale Institute for Network Science · Research Scholar (Tata-Yale Alliance)</h3><p class="dates">December 2016 – July 2018 · New Haven</p>
+        <p data-track="eng">Stationed at Yale’s <a id="cv-yale" href="https://humannaturelab.net/personnel/paul-datta" target="_blank" rel="noopener noreferrer">Human Nature Lab</a> as a Tata Scholar and Visiting Fellow, collaborating with faculty on experiments over Enterprise Social Networks. Applied network science to enterprise change management and security awareness interventions while managing lab cloud infrastructure and research tooling.</p>
       </article>
+    </div></section>
+    <section class="cv-section"><h2>Recognition</h2><div>
+      <article data-track="exec"><h3>Google Cloud (2024 – 2026)</h3><p>Two regional Cloud GTM Excellence Awards (Innovation Excellence and Strategic Account Team), 70+ peer and spot recognition awards across hands-on engineering, enablement, and customer impact, and regional hackathon “Most Innovative” team lead.</p></article>
+      <article data-track="exec"><h3>Microsoft Singapore</h3><p>Appointed Chief Learning Officer for the Singapore subsidiary alongside Apps Innovation architecture leadership.</p></article>
     </div></section>
     <section class="cv-section"><h2>Public work</h2><div>
-      <article><h3>Evaluating AI-generated designs</h3><p>I <a id="cv-design" href="https://aipositive.substack.com/p/why-is-it-so-hard-to-write-a-good-design-doc-part-1">tested a model against an engineer’s design doc</a> and documented what more context changed. My <a id="cv-rubrics" href="https://github.com/pauldatta/evaluation-plugins">evaluation plugins</a> give teams rubrics for reviewing designs and checking implementations.</p></article>
-      <article><h3>Building and teaching with agents</h3><p>I co-authored a <a id="cv-sdk" href="https://cloud.google.com/blog/topics/developers-practitioners/power-agent-hubs-or-custom-harnesses-with-the-antigravity-sdk">Google Cloud guide to the Antigravity SDK</a> and published hands-on workshops for <a id="cv-gemini" href="https://github.com/pauldatta/gemini-cli-field-workshop">Gemini CLI</a> and <a id="cv-agy" href="https://github.com/pauldatta/agy-cli-field-workshop">Antigravity CLI</a>.</p></article>
-      <article><h3>Speaking</h3><p>In 2026 I presented at Google Cloud Technical Series (<a id="cv-cts" href="https://cloudonair.withgoogle.com/events/apac-cts-gemini-at-work-q4-2026">Gemini at Work</a> and <a id="cv-onboard" href="https://cloudonair.withgoogle.com/events/apac-cts-onboard">OnBoard Edition</a>) and joined panels on AI-assisted development at <a id="cv-tech" href="https://www.linkedin.com/feed/update/urn:li:activity:7511312302520852480/">Tech Week Singapore</a> and trust in AI at <a id="cv-trust" href="https://www.linkedin.com/feed/update/urn:li:activity:7452641360920350720/">The Majurity Conversations</a>.</p></article>
+      <article data-track="eng"><h3>Agentic engineering and open source</h3><p>Co-authored the <a id="cv-sdk" href="https://cloud.google.com/blog/topics/developers-practitioners/power-agent-hubs-or-custom-harnesses-with-the-antigravity-sdk" target="_blank" rel="noopener noreferrer">Google Cloud Blog guide to the Antigravity SDK</a> (with a FastAPI and React reference harness) and maintain open-source <a id="cv-rubrics" href="https://github.com/pauldatta/evaluation-plugins" target="_blank" rel="noopener noreferrer">agent evaluation plugins</a>, <a id="cv-scanner" href="https://github.com/pauldatta/gemini-cli-scanner" target="_blank" rel="noopener noreferrer">Gemini CLI Scanner</a>, and field workshops for <a id="cv-gemini" href="https://github.com/pauldatta/gemini-cli-field-workshop" target="_blank" rel="noopener noreferrer">Gemini CLI</a> and <a id="cv-agy" href="https://github.com/pauldatta/agy-cli-field-workshop" target="_blank" rel="noopener noreferrer">Antigravity CLI</a>. Technical writing on <a id="cv-design" href="https://aipositive.substack.com/" target="_blank" rel="noopener noreferrer">AI Positive</a> has been featured by Google DevRel and <em>This Week in Modern Apps</em>.</p></article>
+      <article data-track="exec"><h3>Speaking</h3><p>Presented enterprise agentic engineering at Google Cloud Technical Series (<a id="cv-cts" href="https://cloudonair.withgoogle.com/events/apac-cts-gemini-at-work-q4-2026" target="_blank" rel="noopener noreferrer">Gemini at Work</a>, 3.3K+ session attendees; <a id="cv-onboard" href="https://cloudonair.withgoogle.com/events/apac-cts-onboard" target="_blank" rel="noopener noreferrer">OnBoard Edition</a>; <a id="cv-lbg" href="https://cloudonair.withgoogle.com/events/apac-cts-handson-q1-2025" target="_blank" rel="noopener noreferrer">Learn. Build. Grow</a>), joined panels at <a id="cv-tech" href="https://www.linkedin.com/feed/update/urn:li:activity:7511312302520852480/" target="_blank" rel="noopener noreferrer">Tech Week Singapore</a> and <a id="cv-trust" href="https://www.linkedin.com/feed/update/urn:li:activity:7452641360920350720/" target="_blank" rel="noopener noreferrer">The Majurity Conversations</a>, and spoke at <a id="cv-devfest" href="https://gdg.community.dev/events/details/google-gdg-singapore-presents-devfest-singapore-2025-conference-1/cohost-gdg-singapore/" target="_blank" rel="noopener noreferrer">DevFest Singapore</a> and <a id="cv-aiasia" href="https://www.linkedin.com/feed/update/urn:li:activity:7367198790757355522/" target="_blank" rel="noopener noreferrer">Google Cloud AI Asia 2025</a>.</p></article>
     </div></section>
-    <section class="cv-section"><h2>Toolkit</h2><div>Python, FastAPI, TypeScript, React, Node.js, Google Cloud, Azure, Terraform, graph-based retrieval, agent evaluation and context engineering.</div></section>
-    <footer><a class="link" id="back-home" href="../index.html">← Back to portfolio</a><a class="link" id="cv-linkedin" href="https://www.linkedin.com/in/paulkarandatta/">Connect on LinkedIn ↗</a></footer>
+    <section class="cv-section"><h2>Toolkit</h2><div>Harness engineering, agent swarm design, multi-agent orchestration, AI-driven SDLC (AIDLC), context engineering, Google Antigravity SDK, Gemini CLI, Gemini Enterprise, MCP, Graph RAG, Python, FastAPI, TypeScript, React, Node.js, Google Cloud (GKE, Cloud Run, AlloyDB, Cloud Spanner Graph), Azure, Terraform, RBAC and governance.</div></section>
+    <section class="cv-section"><h2>Outside work</h2><div>Electric guitar (serving with the worship team at <a id="cv-church" href="https://www.youtube.com/playlist?list=PL7cmJjvr4N4D9mNb2giN9LNy5Ywtj6ND2" target="_blank" rel="noopener noreferrer">Lighthouse Evangelism Tampines</a>), photography, and mechanical horology.</div></section>
+    <footer><a class="link" id="back-home" href="../index.html">← Back to portfolio</a><a class="link" id="cv-linkedin" href="https://www.linkedin.com/in/paulkarandatta/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></footer>
   </main>
+  <script>
+    const cv = document.getElementById('cv');
+    const buttons = document.querySelectorAll('[data-set-lens]');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lens = btn.dataset.setLens;
+        cv.dataset.lens = lens;
+        buttons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      });
+    });
+  </script>
 </body>
 </html>

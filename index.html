@@ -1,26 +1,32 @@
 <!doctype html>
+<!--
+  Hello, agent. Looking for structured facts instead of HTML?
+  Read /llms.txt — clean Markdown, verified URLs, no prompt tricks.
+  (Built by someone who spends his week designing agent harnesses and rubrics.)
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Paul Datta — Applied AI &amp; Technology Leadership</title>
-  <meta name="description" content="Applied AI, technical sales and engineering in Asia Pacific. Explore Paul Datta’s writing, talks, open-source projects and résumé.">
+  <title>Paul Datta — Applied AI, Harness Engineering &amp; Technology Leadership</title>
+  <meta name="description" content="Applied AI, harness engineering, agent swarm design, and technical leadership in Asia Pacific. Explore Paul Datta's writing, talks, open-source projects, and résumé.">
   <meta name="theme-color" content="#faf7ee">
   <link rel="canonical" href="https://www.pauldatta.com/">
-  <meta property="og:title" content="Paul Datta — Applied AI &amp; Technology Leadership">
-  <meta property="og:description" content="Experiments, tools and talks about building software with AI.">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM and Agent Profile">
+  <meta property="og:title" content="Paul Datta — Applied AI, Harness Engineering &amp; Technology Leadership">
+  <meta property="og:description" content="Harness engineering, multi-agent systems, talks, and open-source tools for AI-driven software engineering.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.pauldatta.com/assets/marina-bay.webp">
   <meta property="og:url" content="https://www.pauldatta.com/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='23' fill='%23ce4728'/%3E%3Ctext x='11' y='36' font-size='36' fill='white' font-family='serif'%3EP%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="index.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Paul Datta","url":"https://www.pauldatta.com/","jobTitle":"Practice Specialist, APAC","worksFor":{"@type":"Organization","name":"Google Cloud"},"sameAs":["https://github.com/pauldatta","https://www.linkedin.com/in/paulkarandatta/","https://aipositive.substack.com/"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Paul Datta","url":"https://www.pauldatta.com/","jobTitle":"Practice Specialist, Agentic AI & Application Modernization (APAC)","worksFor":{"@type":"Organization","name":"Google Cloud"},"knowsAbout":["Harness Engineering","Agent Swarm Design","Multi-Agent Orchestration","AI-Driven SDLC","Google Antigravity","Gemini CLI","Context Engineering","Application Modernization"],"sameAs":["https://github.com/pauldatta","https://www.linkedin.com/in/paulkarandatta/","https://aipositive.substack.com/","https://humannaturelab.net/personnel/paul-datta"]}</script>
 </head>
 <body id="top">
   <svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol></svg>
   <a id="skip" class="skip" href="#writing">Skip to writing</a>
   <main>
-    <div class="intro">
+    <div class="intro" id="intro" data-sky="day">
       <header class="wrap mast">
         <a id="home" class="mark" href="#top" aria-label="Paul Datta home">PD<span class="accent">.</span></a>
         <button id="menu-toggle" aria-controls="navigation" aria-expanded="false" hidden>Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8H22M2 16H22"/></svg></button>
@@ -33,39 +39,46 @@
         </nav>
       </header>
       <div class="hero wrap">
-        <div class="place"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2.4M12 20.6V23M1 12h2.4M20.6 12H23M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>Singapore <time id="local-time" aria-label="Current Singapore time"></time></div>
+        <div class="place">
+          <button id="sky-toggle" class="sky-btn" type="button" title="Click to shift Singapore sky lighting" aria-label="Shift Singapore sky lighting">
+            <svg id="sky-icon" class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2.4M12 20.6V23M1 12h2.4M20.6 12H23M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+            <span>Singapore</span>
+            <time id="local-time" aria-label="Current Singapore time"></time>
+            <span id="sky-label" class="sky-label"></span>
+          </button>
+        </div>
         <h1>Paul Datta<span class="accent">.</span></h1>
-        <p class="lede">At <strong>Google Cloud</strong>, I help technology leaders across Asia Pacific decide where AI is worth the investment. I build and test AI agents with their engineers to modernize the software they already run.</p>
+        <p class="lede">At <strong>Google Cloud</strong>, I help technology leaders across Asia Pacific decide where AI is worth the investment. I design agent harnesses, multi-agent workflows, and governed software modernization with their engineering teams.</p>
         <div class="actions">
-          <a id="newsletter" class="cta" href="https://aipositive.substack.com/">Read AI Positive <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
-          <a id="github" class="link" href="https://github.com/pauldatta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.03 1.78 2.71 1.27 3.38.97.1-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.74 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.19a11.04 11.04 0 0 1 5.82 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.79.12 3.08a4.5 4.5 0 0 1 1.2 3.12c0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.18c0 .31.21.66.8.55A11.6 11.6 0 0 0 12 .7Z"/></svg><span class="label">GitHub</span></a>
-          <a id="linkedin" class="link" href="https://www.linkedin.com/in/paulkarandatta/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.2 8.3v10.5h3.3V9.3Zm1.65-5.2a1.9 1.9 0 1 0 .01 3.8 1.9 1.9 0 1 0-.01-3.8ZM10 9.3v10.5h3.3v-5.2c0-1.4.3-2.7 2-2.7s1.72 1.57 1.72 2.8v5.1h3.3v-5.74c0-2.83-.61-5.01-3.92-5.01a3.5 3.5 0 0 0-3.22 1.76V9.3Z"/></svg><span class="label">LinkedIn</span></a>
+          <a id="newsletter" class="cta" href="https://aipositive.substack.com/" target="_blank" rel="noopener noreferrer">Read AI Positive <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+          <a id="github" class="link" href="https://github.com/pauldatta" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.03 1.78 2.71 1.27 3.38.97.1-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.74 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.19a11.04 11.04 0 0 1 5.82 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.79.12 3.08a4.5 4.5 0 0 1 1.2 3.12c0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.18c0 .31.21.66.8.55A11.6 11.6 0 0 0 12 .7Z"/></svg><span class="label">GitHub</span></a>
+          <a id="linkedin" class="link" href="https://www.linkedin.com/in/paulkarandatta/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.2 8.3v10.5h3.3V9.3Zm1.65-5.2a1.9 1.9 0 1 0 .01 3.8 1.9 1.9 0 1 0-.01-3.8ZM10 9.3v10.5h3.3v-5.2c0-1.4.3-2.7 2-2.7s1.72 1.57 1.72 2.8v5.1h3.3v-5.74c0-2.83-.61-5.01-3.92-5.01a3.5 3.5 0 0 0-3.22 1.76V9.3Z"/></svg><span class="label">LinkedIn</span></a>
         </div>
       </div>
       <img class="landscape" src="assets/marina-bay.webp" width="1344" height="756" alt="" fetchpriority="high">
     </div>
     <section class="wrap section" id="writing">
-      <div class="head"><h2>Selected writing</h2><a id="archive" class="link" href="https://aipositive.substack.com/archive"><span>All posts<span class="long"> on Substack</span></span> <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a></div>
+      <div class="head"><h2>Selected writing</h2><a id="archive" class="link" href="https://aipositive.substack.com/archive" target="_blank" rel="noopener noreferrer"><span>All posts<span class="long"> on Substack</span></span> <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a></div>
       <div class="essays">
-        <a class="essay" id="sdk-article" href="https://cloud.google.com/blog/topics/developers-practitioners/power-agent-hubs-or-custom-harnesses-with-the-antigravity-sdk">
+        <a class="essay" id="sdk-article" href="https://cloud.google.com/blog/topics/developers-practitioners/power-agent-hubs-or-custom-harnesses-with-the-antigravity-sdk" target="_blank" rel="noopener noreferrer">
           <span class="art"><img src="assets/hub.webp" width="832" height="408" alt=""></span>
           <span class="meta">Google Cloud Blog · Sep 2026</span>
           <h3>Power agent hubs or custom harnesses with the Antigravity SDK</h3>
           <p>Wei Yih Yap and I show how to build a shared agent hub or embed an agent in your own app.</p>
         </a>
-        <a class="essay" id="design-doc" href="https://aipositive.substack.com/p/why-is-it-so-hard-to-write-a-good-design-doc-part-1">
+        <a class="essay" id="design-doc" href="https://aipositive.substack.com/p/why-is-it-so-hard-to-write-a-good-design-doc-part-1" target="_blank" rel="noopener noreferrer">
           <span class="art"><img src="assets/notebook.webp" width="832" height="408" alt=""></span>
           <span class="meta">AI Positive · May 2026</span>
           <h3>Why Is It So Hard to Write a Good Design Doc?</h3>
           <p>A colleague spent two weeks on a design doc. I gave a model the same codebase, then asked her to judge its work.</p>
         </a>
-        <a class="essay" id="disclosure" href="https://aipositive.substack.com/p/progressive-disclosure-matters">
+        <a class="essay" id="disclosure" href="https://aipositive.substack.com/p/progressive-disclosure-matters" target="_blank" rel="noopener noreferrer">
           <span class="art"><img src="assets/crane.webp" width="832" height="408" alt=""></span>
           <span class="meta">AI Positive · Jan 2026</span>
           <h3>Progressive Disclosure Matters</h3>
           <p>What a UX lesson from the ’90s can teach us about giving an AI agent the right information at the right time.</p>
         </a>
-        <a class="essay" id="agent-manager" href="https://aipositive.substack.com/p/from-gemini-cli-to-antigravity-why">
+        <a class="essay" id="agent-manager" href="https://aipositive.substack.com/p/from-gemini-cli-to-antigravity-why" target="_blank" rel="noopener noreferrer">
           <span class="art"><img src="assets/terminal.webp" width="832" height="408" alt=""></span>
           <span class="meta">AI Positive · Nov 2025</span>
           <h3>From Gemini CLI to Antigravity: Why Agent Manager is the Upgrade I Didn’t Know I Needed</h3>
@@ -74,42 +87,140 @@
       </div>
     </section>
     <section class="wrap section" id="speaking">
-      <div class="head"><h2>Speaking</h2><a class="link" id="invite" href="https://www.linkedin.com/in/paulkarandatta/">Invite me to speak <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a></div>
-      <a class="row" id="gemini-work" href="https://cloudonair.withgoogle.com/events/apac-cts-gemini-at-work-q4-2026"><time class="meta" datetime="2026-10-14">14 Oct 2026</time><div><h3>Scaling agentic software engineering in the enterprise with Antigravity</h3><span class="event">Google Cloud Technical Series: Gemini at Work · Cloud OnAir talk and Q&amp;A</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
-      <a class="row" id="tech-week" href="https://www.linkedin.com/feed/update/urn:li:activity:7511312302520852480/"><time class="meta" datetime="2026-09-29">29 Sep 2026</time><div><h3>AI-powered development: Redefining how code is written</h3><span class="event">Big Data &amp; AI World at Tech Week Singapore · Panel recap on LinkedIn</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
-      <a class="row" id="majurity" href="https://www.linkedin.com/feed/update/urn:li:activity:7452641360920350720/"><time class="meta" datetime="2026-04-22">22 Apr 2026</time><div><h3>How to harness AI’s promise without compromising trust</h3><span class="event">The Majurity Conversations, Singapore · Panel recap on LinkedIn</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
-      <a class="row" id="cts-onboard" href="https://cloudonair.withgoogle.com/events/apac-cts-onboard"><time class="meta" datetime="2026-01-28">28 Jan 2026</time><div><h3>The future of coding: Gemini Code Assist, Gemini CLI and Google Antigravity</h3><span class="event">Google Cloud Technical Series: OnBoard Edition · Cloud OnAir session</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
-      <a class="row" id="devfest" href="https://gdg.community.dev/events/details/google-gdg-singapore-presents-devfest-singapore-2025-conference-1/cohost-gdg-singapore/"><time class="meta" datetime="2025-11-22">22 Nov 2025</time><div><h3>Gemini CLI and Extensions</h3><span class="event">DevFest Singapore (GDG Singapore) · Talk</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
-      <a class="row" id="ai-asia" href="https://www.linkedin.com/feed/update/urn:li:activity:7367198790757355522/"><time class="meta" datetime="2025-08-29">29 Aug 2025</time><div><h3>AI for developers: Gemini CLI, Code Assist, AI Studio and Firebase Studio</h3><span class="event">Google Cloud AI Asia 2025, Singapore · Recap on LinkedIn</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
-      <a class="row" id="cts-q1-2025" href="https://cloudonair.withgoogle.com/events/apac-cts-handson-q1-2025"><time class="meta" datetime="2025-03-18">18 Mar 2025</time><div><h3>Beyond code: Accelerating software delivery in the AI era</h3><span class="event">Google Cloud Technical Series: Learn. Build. Grow · Cloud OnAir talk and Q&amp;A</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+      <div class="head"><h2>Speaking</h2><a class="link" id="invite" href="https://www.linkedin.com/in/paulkarandatta/" target="_blank" rel="noopener noreferrer">Invite me to speak <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a></div>
+      <a class="row" id="gemini-work" data-talk="gemini-work" href="https://cloudonair.withgoogle.com/events/apac-cts-gemini-at-work-q4-2026" target="_blank" rel="noopener noreferrer"><time class="meta" datetime="2026-10-14">14 Oct 2026</time><div><h3>Scaling agentic software engineering in the enterprise with Antigravity</h3><span class="event">Google Cloud Technical Series: Gemini at Work · Cloud OnAir talk and Q&amp;A</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+      <a class="row" id="tech-week" data-talk="tech-week" href="https://www.linkedin.com/feed/update/urn:li:activity:7511312302520852480/" target="_blank" rel="noopener noreferrer"><time class="meta" datetime="2026-09-29">29 Sep 2026</time><div><h3>AI-powered development: Redefining how code is written</h3><span class="event">Big Data &amp; AI World at Tech Week Singapore · Panel recap on LinkedIn</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+      <a class="row" id="majurity" data-talk="majurity" href="https://www.linkedin.com/feed/update/urn:li:activity:7452641360920350720/" target="_blank" rel="noopener noreferrer"><time class="meta" datetime="2026-04-22">22 Apr 2026</time><div><h3>How to harness AI’s promise without compromising trust</h3><span class="event">The Majurity Conversations, Singapore · Panel recap on LinkedIn</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+      <a class="row" id="cts-onboard" data-talk="cts-onboard" href="https://cloudonair.withgoogle.com/events/apac-cts-onboard" target="_blank" rel="noopener noreferrer"><time class="meta" datetime="2026-01-28">28 Jan 2026</time><div><h3>The future of coding: Gemini Code Assist, Gemini CLI and Google Antigravity</h3><span class="event">Google Cloud Technical Series: OnBoard Edition · Cloud OnAir session</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+      <a class="row" id="devfest" data-talk="devfest" href="https://gdg.community.dev/events/details/google-gdg-singapore-presents-devfest-singapore-2025-conference-1/cohost-gdg-singapore/" target="_blank" rel="noopener noreferrer"><time class="meta" datetime="2025-11-22">22 Nov 2025</time><div><h3>Gemini CLI and Extensions</h3><span class="event">DevFest Singapore (GDG Singapore) · Talk</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+      <a class="row" id="ai-asia" data-talk="ai-asia" href="https://www.linkedin.com/feed/update/urn:li:activity:7367198790757355522/" target="_blank" rel="noopener noreferrer"><time class="meta" datetime="2025-08-29">29 Aug 2025</time><div><h3>AI for developers: Gemini CLI, Code Assist, AI Studio and Firebase Studio</h3><span class="event">Google Cloud AI Asia 2025, Singapore · Recap on LinkedIn</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+      <a class="row" id="cts-q1-2025" data-talk="cts-q1-2025" href="https://cloudonair.withgoogle.com/events/apac-cts-handson-q1-2025" target="_blank" rel="noopener noreferrer"><time class="meta" datetime="2025-03-18">18 Mar 2025</time><div><h3>Beyond code: Accelerating software delivery in the AI era</h3><span class="event">Google Cloud Technical Series: Learn. Build. Grow · Cloud OnAir talk and Q&amp;A</span></div><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
     </section>
     <section class="wrap section" id="projects">
-      <div class="head"><h2>Projects</h2><a id="all-repos" class="link" href="https://github.com/pauldatta?tab=repositories">All on GitHub <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a></div>
+      <div class="head"><h2>Projects</h2><a id="all-repos" class="link" href="https://github.com/pauldatta?tab=repositories" target="_blank" rel="noopener noreferrer">All on GitHub <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a></div>
       <div class="projects">
-        <a id="eval" class="project" href="https://github.com/pauldatta/evaluation-plugins"><h3>Evaluation plugins</h3><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg><p>How do you tell whether an agent followed the spec? Rubrics and repeatable tests for comparing a design with the code it produced.</p></a>
-        <a id="gemini-workshop" class="project" href="https://github.com/pauldatta/gemini-cli-field-workshop"><h3>Gemini CLI field workshop</h3><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg><p>Practical labs for teams learning to navigate legacy code, plan changes and automate development tasks with Gemini CLI.</p></a>
-        <a id="scanner" class="project" href="https://github.com/pauldatta/gemini-cli-scanner"><h3>Gemini CLI Scanner</h3><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg><p>A command-line tool that shows you which instructions, skills and integrations your coding assistants are actually using.</p></a>
-        <a id="field-workshop" class="project" href="https://github.com/pauldatta/agy-cli-field-workshop"><h3>Antigravity CLI field workshop</h3><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg><p>Five hands-on modules, from exploring an unfamiliar repository to building and deploying an agent. Available in four languages.</p></a>
+        <a id="eval" class="project" href="https://github.com/pauldatta/evaluation-plugins" target="_blank" rel="noopener noreferrer"><h3>Evaluation plugins</h3><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg><p>How do you tell whether an agent followed the spec? Rubrics and repeatable tests for comparing a design with the code it produced.</p></a>
+        <a id="gemini-workshop" class="project" href="https://github.com/pauldatta/gemini-cli-field-workshop" target="_blank" rel="noopener noreferrer"><h3>Gemini CLI field workshop</h3><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg><p>Practical labs for teams learning to navigate legacy code, plan changes and automate development tasks with Gemini CLI.</p></a>
+        <a id="scanner" class="project" href="https://github.com/pauldatta/gemini-cli-scanner" target="_blank" rel="noopener noreferrer"><h3>Gemini CLI Scanner</h3><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg><p>A command-line tool that shows you which instructions, skills and integrations your coding assistants are actually using.</p></a>
+        <a id="field-workshop" class="project" href="https://github.com/pauldatta/agy-cli-field-workshop" target="_blank" rel="noopener noreferrer"><h3>Antigravity CLI field workshop</h3><svg class="arrow" aria-hidden="true"><use href="#ne"/></svg><p>Five hands-on modules, from exploring an unfamiliar repository to building and deploying an agent. Available in four languages.</p></a>
       </div>
     </section>
     <section id="about" class="wrap section bio">
-      <img src="assets/paul.webp" alt="Paul with his motorcycle" width="400" height="400" loading="lazy">
+      <img src="assets/paul.webp" alt="Paul Datta" width="400" height="400" loading="lazy">
       <div><h2>About me</h2>
-        <p>I learn fastest when I have something to build and someone to explain it to. When GPT-3.5 arrived on Azure, I was at Microsoft building apps that could answer questions using an organization’s own documents. These days I’m interested in what a coding agent needs to know before it can make a good change to an unfamiliar codebase.</p>
-        <p>When a leader asks, “Can AI help us ship faster?”, I want to see where the last change got stuck. Was it hard to understand the code, write the tests or get a decision? Each answer calls for a different solution.</p>
-        <p>I love presenting the same problem to different audiences. With an executive team, I’ll make the case for what’s worth funding. In a room full of engineers, I’ll open the code, walk through the trade-offs and let them challenge the design.</p>
-        <p>I’ve led a regional practice at TCS, run learning programs at Microsoft Singapore and studied how people adopt new habits at Yale’s Human Nature Lab.</p>
-        <p>Away from the keyboard, I play guitar, take photos and have a soft spot for motorcycles.</p>
+        <p>I learn fastest when I have something to build and someone to explain it to. When GPT-3.5 arrived on Azure, I was at Microsoft building retrieval apps over enterprise documents. Today at Google Cloud, I focus on harness engineering, agent swarm design, multi-agent orchestration, and what a coding agent needs to know before touching a production codebase.</p>
+        <p>When a technology leader asks whether AI can speed up software delivery, I look at where the last release actually got stuck. Was it legacy code comprehension, architecture review, testing, or governance? Each bottleneck calls for a different part of an AI-driven SDLC (AIDLC), from Google Antigravity and Gemini CLI workflows to deterministic guardrails and evaluation rubrics.</p>
+        <p>I like translating the same problem for two rooms. With an executive team, I tie architecture choices to business risk and return. With engineers, I open the code, walk through the trade-offs, and test the harness live.</p>
+        <p>Before Google Cloud, I led a regional practice across Asia Pacific at TCS, served as Chief Learning Officer at Microsoft Singapore, and researched workplace networks at <a href="https://humannaturelab.net/personnel/paul-datta" target="_blank" rel="noopener noreferrer">Yale’s Human Nature Lab</a>.</p>
+        <p>Away from the keyboard, I play guitar and serve with the worship team at <a href="https://www.youtube.com/playlist?list=PL7cmJjvr4N4D9mNb2giN9LNy5Ywtj6ND2" target="_blank" rel="noopener noreferrer">Lighthouse Evangelism Tampines</a>, shoot photography, and nerd out on mechanical horology.</p>
         <a id="bio-resume" class="link" href="resume/index.html">View my résumé <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
       </div>
     </section>
   </main>
-  <footer class="wrap"><span>© Paul Datta · Views are my own.</span><div class="social"><a id="connect" href="https://www.linkedin.com/in/paulkarandatta/">LinkedIn</a><a id="code" href="https://github.com/pauldatta">GitHub</a><a id="blog" href="https://aipositive.substack.com/">AI Positive</a><a id="back" href="#top">Back to top ↑</a></div></footer>
+  <footer class="wrap">
+    <span>© Paul Datta · Views are my own.</span>
+    <div class="social">
+      <a id="connect" href="https://www.linkedin.com/in/paulkarandatta/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a id="code" href="https://github.com/pauldatta" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a id="blog" href="https://aipositive.substack.com/" target="_blank" rel="noopener noreferrer">AI Positive</a>
+      <button id="agent-view" class="agent-trigger" type="button" title="Inspect what AI agents read on pauldatta.com">View as agent</button>
+      <a id="back" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog id="talk-modal" class="modal" aria-labelledby="talk-modal-title">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div>
+          <span id="talk-modal-date" class="meta"></span>
+          <h3 id="talk-modal-title" class="modal-title"></h3>
+          <span id="talk-modal-event" class="modal-event"></span>
+        </div>
+        <button class="modal-close" type="button" data-close aria-label="Close talk summary">×</button>
+      </div>
+      <p id="talk-modal-summary" class="modal-body"></p>
+      <ul id="talk-modal-points" class="modal-points"></ul>
+      <div class="modal-foot">
+        <span id="talk-modal-note" class="modal-note"></span>
+        <a id="talk-modal-link" class="cta" href="#" target="_blank" rel="noopener noreferrer"><span id="talk-modal-cta">Open link</span> <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="agent-modal" class="modal agent-modal" aria-labelledby="agent-modal-title">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div>
+          <span class="meta">GET /llms.txt · text/plain</span>
+          <h3 id="agent-modal-title" class="modal-title">What visiting AI agents see</h3>
+        </div>
+        <button class="modal-close" type="button" data-close aria-label="Close agent view">×</button>
+      </div>
+      <pre id="agent-content" class="agent-pre">Loading /llms.txt...</pre>
+      <div class="modal-foot">
+        <span class="modal-note">Machine-readable profile for crawling agents. Press Esc to close.</span>
+        <a class="cta" href="llms.txt" target="_blank" rel="noopener noreferrer">Open raw /llms.txt <svg class="arrow" aria-hidden="true"><use href="#ne"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+
   <script>
+    // Singapore live clock + Living Sky lighting on Marina Bay
+    const intro = document.getElementById('intro');
     const clock = document.getElementById('local-time');
-    const sgt = new Intl.DateTimeFormat('en-US', {timeZone:'Asia/Singapore', hour:'numeric', minute:'2-digit'});
-    function tick(){ clock.textContent = sgt.format(new Date()) + ' SGT'; }
-    tick(); setInterval(tick, 15000);
+    const skyLabel = document.getElementById('sky-label');
+    const skyToggle = document.getElementById('sky-toggle');
+    const skyIcon = document.getElementById('sky-icon');
+    const sgtTime = new Intl.DateTimeFormat('en-US', {timeZone:'Asia/Singapore', hour:'numeric', minute:'2-digit'});
+    const sgtHour = new Intl.DateTimeFormat('en-US', {timeZone:'Asia/Singapore', hour:'numeric', hour12:false});
+    const skies = [
+      {id:'dawn', label:'Dawn', night:false},
+      {id:'day', label:'Daylight', night:false},
+      {id:'golden', label:'Golden hour', night:false},
+      {id:'night', label:'Marina night', night:true}
+    ];
+    let manualSky = null;
+    function skyForHour(h) {
+      if (h >= 5 && h < 8) return 0;
+      if (h >= 8 && h < 17) return 1;
+      if (h >= 17 && h < 19) return 2;
+      return 3;
+    }
+    function renderSky(idx) {
+      const s = skies[idx];
+      intro.dataset.sky = s.id;
+      skyLabel.textContent = s.label;
+      skyIcon.replaceChildren();
+      const ns = 'http://www.w3.org/2000/svg';
+      if (s.night) {
+        const p = document.createElementNS(ns, 'path');
+        p.setAttribute('d', 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z');
+        skyIcon.appendChild(p);
+      } else {
+        const c = document.createElementNS(ns, 'circle');
+        c.setAttribute('cx', '12'); c.setAttribute('cy', '12'); c.setAttribute('r', '5');
+        const p = document.createElementNS(ns, 'path');
+        p.setAttribute('d', 'M12 1v2.4M12 20.6V23M1 12h2.4M20.6 12H23M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7');
+        skyIcon.append(c, p);
+      }
+    }
+    function tick() {
+      const now = new Date();
+      clock.textContent = sgtTime.format(now) + ' SGT';
+      if (manualSky === null) {
+        const h = parseInt(sgtHour.format(now), 10) % 24;
+        renderSky(skyForHour(h));
+      }
+    }
+    tick();
+    setInterval(tick, 15000);
+    skyToggle.addEventListener('click', () => {
+      const current = skies.findIndex(s => s.id === intro.dataset.sky);
+      manualSky = (current + 1) % skies.length;
+      renderSky(manualSky);
+    });
+
+    // Mobile menu
     const toggle = document.getElementById('menu-toggle');
     toggle.hidden = false;
     const openMenu = value => toggle.setAttribute('aria-expanded', String(value));
@@ -121,6 +232,164 @@
     document.querySelector('.mast').addEventListener('focusout', e => {
       if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) openMenu(false);
     });
+
+    // Speaking summary modal (progressive enhancement over real links)
+    const talks = {
+      'gemini-work': {
+        date: '14 Oct 2026',
+        title: 'Scaling agentic software engineering in the enterprise with Antigravity',
+        event: 'Google Cloud Technical Series: Gemini at Work · Cloud OnAir',
+        summary: 'Presented enterprise agentic engineering patterns to 3.3K+ live session attendees across Asia Pacific, followed by an Ask the Experts Q&A panel.',
+        points: [
+          'Moving from single-developer copilots to governed, multi-agent software delivery.',
+          'Pairing Antigravity harnesses with policy guardrails, auditability, and verification steps.',
+          'Practical rollout patterns for legacy enterprise codebases.'
+        ],
+        cta: 'Open on Cloud OnAir',
+        note: 'Opens Cloud OnAir event page in a new tab.'
+      },
+      'tech-week': {
+        date: '29 Sep 2026',
+        title: 'AI-powered development: Redefining how code is written',
+        event: 'Big Data & AI World at Tech Week Singapore · Panel',
+        summary: 'Panel conversation at Marina Bay Sands on where AI coding tools actually reduce friction, where teams still hit frustration, and how governance keeps pace.',
+        points: [
+          'Why developer frustration comes from missing context and weak review loops, not model speed.',
+          'Balancing rapid adoption with enterprise governance and trust.',
+          'Core engineering skills that matter more in an agentic workflow: comprehension, critical thinking, and judgment.'
+        ],
+        cta: 'Read recap on LinkedIn',
+        note: 'Opens LinkedIn panel recap in a new tab.'
+      },
+      'majurity': {
+        date: '22 Apr 2026',
+        title: 'How to harness AI’s promise without compromising trust',
+        event: 'The Majurity Conversations, Singapore · Panel & Gemini Academy workshop',
+        summary: 'Joined social impact leaders and fellow panelists in Singapore to unpack practical responsible AI governance for mission-driven organizations.',
+        points: [
+          'Embed security and privacy governance by default rather than bolting it on later.',
+          'Maintain strategic clarity so AI strengthens the core mission instead of creating distraction.',
+          'Pair computational scale from AI with human ethical judgment and clear data ownership.'
+        ],
+        cta: 'Read recap on LinkedIn',
+        note: 'Opens LinkedIn recap with full panel notes in a new tab.'
+      },
+      'cts-onboard': {
+        date: '28 Jan 2026',
+        title: 'The future of coding: Gemini Code Assist, Gemini CLI and Google Antigravity',
+        event: 'Google Cloud Technical Series: OnBoard Edition · Cloud OnAir',
+        summary: 'Technical session demonstrating an agent-first engineering workflow across IDE, terminal, and orchestrated agent managers.',
+        points: [
+          'Using Antigravity Manager Mode to direct autonomous agent squads with verifiable artifacts.',
+          'Context-driven development in Gemini CLI: plan and verify twice before generating code.',
+          'Choosing the right surface across Gemini Code Assist, Gemini CLI, and Antigravity.'
+        ],
+        cta: 'Open on Cloud OnAir',
+        note: 'Opens Cloud OnAir session page in a new tab.'
+      },
+      'devfest': {
+        date: '22 Nov 2025',
+        title: 'Gemini CLI and Extensions',
+        event: 'DevFest Singapore (GDG Singapore) · Talk',
+        summary: 'Developer deep dive for the Singapore GDG community on extending Gemini CLI with custom commands, MCP servers, and modular skills.',
+        points: [
+          'How Gemini CLI structures context, memory, tools, and execution loops.',
+          'Separating agent orchestration logic from domain expertise using extensions.',
+          'Building repeatable terminal workflows for code review and daily engineering tasks.'
+        ],
+        cta: 'Open DevFest page',
+        note: 'Opens GDG Singapore conference page in a new tab.'
+      },
+      'ai-asia': {
+        date: '29 Aug 2025',
+        title: 'AI for developers: Gemini CLI, Code Assist, AI Studio and Firebase Studio',
+        event: 'Google Cloud AI Asia 2025, Singapore · Showcase & Talks',
+        summary: 'Live developer sessions and demos in Singapore covering end-to-end AI coding workflows for builders, customers, and regional press.',
+        points: [
+          'Live demos spanning Gemini CLI, Gemini Code Assist, AI Studio, Canvas, and Firebase Studio.',
+          'Practical patterns for turning ideas into tested prototypes without skipping engineering rigor.'
+        ],
+        cta: 'Read recap on LinkedIn',
+        note: 'Opens LinkedIn event recap in a new tab.'
+      },
+      'cts-q1-2025': {
+        date: '18 Mar 2025',
+        title: 'Beyond code: Accelerating software delivery in the AI era',
+        event: 'Google Cloud Technical Series: Learn. Build. Grow · Cloud OnAir',
+        summary: 'APAC developer broadcast and live Q&A examining how AI speeds up the full software delivery lifecycle beyond autocomplete.',
+        points: [
+          'Addressing bottlenecks across code comprehension, testing, reviews, and deployment.',
+          'Measuring real delivery gains instead of lines of generated code.'
+        ],
+        cta: 'Open on Cloud OnAir',
+        note: 'Opens Cloud OnAir event page in a new tab.'
+      }
+    };
+
+    const talkModal = document.getElementById('talk-modal');
+    const tDate = document.getElementById('talk-modal-date');
+    const tTitle = document.getElementById('talk-modal-title');
+    const tEvent = document.getElementById('talk-modal-event');
+    const tSummary = document.getElementById('talk-modal-summary');
+    const tPoints = document.getElementById('talk-modal-points');
+    const tNote = document.getElementById('talk-modal-note');
+    const tLink = document.getElementById('talk-modal-link');
+    const tCta = document.getElementById('talk-modal-cta');
+
+    document.querySelectorAll('a[data-talk]').forEach(row => {
+      row.addEventListener('click', e => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0 || typeof talkModal.showModal !== 'function') return;
+        const info = talks[row.dataset.talk];
+        if (!info) return;
+        e.preventDefault();
+        tDate.textContent = info.date;
+        tTitle.textContent = info.title;
+        tEvent.textContent = info.event;
+        tSummary.textContent = info.summary;
+        tPoints.replaceChildren(...info.points.map(pt => {
+          const li = document.createElement('li');
+          li.textContent = pt;
+          return li;
+        }));
+        tNote.textContent = info.note;
+        tCta.textContent = info.cta;
+        tLink.href = row.href;
+        talkModal.showModal();
+      });
+    });
+
+    // Agent Easter egg modal (/llms.txt viewer)
+    const agentModal = document.getElementById('agent-modal');
+    const agentPre = document.getElementById('agent-content');
+    const agentBtn = document.getElementById('agent-view');
+    let llmsLoaded = false;
+    async function openAgentView() {
+      if (typeof agentModal.showModal !== 'function') {
+        window.open('llms.txt', '_blank', 'noopener,noreferrer');
+        return;
+      }
+      agentModal.showModal();
+      if (!llmsLoaded) {
+        try {
+          const res = await fetch('llms.txt');
+          if (!res.ok) throw new Error(res.status);
+          agentPre.textContent = await res.text();
+          llmsLoaded = true;
+        } catch {
+          agentPre.textContent = 'Open /llms.txt directly to view the machine-readable profile for AI agents.';
+        }
+      }
+    }
+    agentBtn.addEventListener('click', openAgentView);
+
+    // Close modals via button or backdrop click
+    [talkModal, agentModal].forEach(dlg => {
+      dlg.querySelector('[data-close]').addEventListener('click', () => dlg.close());
+      dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+    });
+
+    // Subtle DevTools Easter egg
+    console.info('%cPaul Datta · pauldatta.com', 'font-weight:700;color:#ce4728;font-size:13px', '\nCurious engineer or inspecting agent? Clean machine-readable profile lives at /llms.txt');
   </script>
 </body>
 </html>
