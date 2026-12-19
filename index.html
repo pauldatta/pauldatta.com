@@ -8,6 +8,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKSMTQQVW9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QKSMTQQVW9');
+  </script>
   <title>Paul Datta — Applied AI, Harness Engineering &amp; Technology Leadership</title>
   <meta name="description" content="Applied AI, harness engineering, agent swarm design, and technical leadership in Asia Pacific. Explore Paul Datta's writing, talks, open-source projects, and résumé.">
   <meta name="theme-color" content="#faf7ee">
@@ -220,10 +227,18 @@
     }
     tick();
     setInterval(tick, 15000);
+    function track(name, params) {
+      if (typeof gtag === 'function') gtag('event', name, params || {});
+    }
     skyToggle.addEventListener('click', () => {
       const current = skies.findIndex(s => s.id === intro.dataset.sky);
       manualSky = (current + 1) % skies.length;
       renderSky(manualSky);
+      track('sky_cycle', { sky_phase: skies[manualSky].id });
+    });
+    ['nav-resume', 'bio-resume'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener('click', () => track('resume_click', { source: id }));
     });
 
     // Mobile menu
@@ -342,12 +357,14 @@
     const tLink = document.getElementById('talk-modal-link');
     const tCta = document.getElementById('talk-modal-cta');
 
+    let activeTalkId = '';
     document.querySelectorAll('a[data-talk]').forEach(row => {
       row.addEventListener('click', e => {
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0 || typeof talkModal.showModal !== 'function') return;
         const info = talks[row.dataset.talk];
         if (!info) return;
         e.preventDefault();
+        activeTalkId = row.dataset.talk;
         tDate.textContent = info.date;
         tTitle.textContent = info.title;
         tEvent.textContent = info.event;
@@ -361,7 +378,11 @@
         tCta.textContent = info.cta;
         tLink.href = row.href;
         talkModal.showModal();
+        track('talk_modal_open', { talk_id: activeTalkId, talk_title: info.title });
       });
+    });
+    tLink.addEventListener('click', () => {
+      if (activeTalkId) track('talk_external_click', { talk_id: activeTalkId, destination_url: tLink.href });
     });
 
     // Agent Easter egg modal (/llms.txt viewer)
@@ -370,6 +391,7 @@
     const agentBtn = document.getElementById('agent-view');
     let llmsLoaded = false;
     async function openAgentView() {
+      track('agent_view_open', { source: 'footer_button' });
       if (typeof agentModal.showModal !== 'function') {
         window.open('llms.txt', '_blank', 'noopener,noreferrer');
         return;

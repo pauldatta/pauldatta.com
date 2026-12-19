@@ -6,6 +6,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QKSMTQQVW9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QKSMTQQVW9');
+  </script>
   <title>Paul Datta — Résumé | Applied AI, Harness Engineering &amp; Technical Leadership</title>
   <meta name="description" content="Paul Datta's résumé: 19 years in enterprise software, harness engineering, multi-agent orchestration, AI-driven SDLC, and APAC technical sales leadership at Google Cloud, Microsoft, TCS, and Yale.">
   <link rel="canonical" href="https://www.pauldatta.com/resume/">
@@ -78,13 +85,21 @@
   <script>
     const cv = document.getElementById('cv');
     const buttons = document.querySelectorAll('[data-set-lens]');
+    function track(name, params) {
+      if (typeof gtag === 'function') gtag('event', name, params || {});
+    }
     buttons.forEach(btn => {
       btn.addEventListener('click', () => {
         const lens = btn.dataset.setLens;
         cv.dataset.lens = lens;
         buttons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        track('resume_lens_change', { lens });
       });
     });
+    const printBtn = document.getElementById('print');
+    if (printBtn) {
+      printBtn.addEventListener('click', () => track('resume_print', { lens: cv.dataset.lens }));
+    }
   </script>
 </body>
 </html>
